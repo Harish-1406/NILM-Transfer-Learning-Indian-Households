@@ -120,10 +120,8 @@ python src/evaluate.py --appliance "air conditioner"
 
 ## 👥 Authors
 
-- **Dhanalakshmi J** — Department of Information Technology, Saveetha Engineering College (Autonomous), Chennai
 - **Harish P K** — Department of Computer Science and Engineering, Saveetha Engineering College (Autonomous), Chennai
 - **Prathiksha R** — Department of Computer Science and Engineering, Saveetha Engineering College (Autonomous), Chennai
-- **Jesila Mol J** — Department of Artificial Intelligence and Data Science, Saveetha Engineering College (Autonomous), Chennai
 - **Bhuvanesh K** — Department of Artificial Intelligence and Data Science, Saveetha Engineering College (Autonomous), Chennai
 
 ## 📄 Citation
