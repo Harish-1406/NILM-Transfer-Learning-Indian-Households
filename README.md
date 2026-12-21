@@ -124,13 +124,4 @@ python src/evaluate.py --appliance "air conditioner"
 - **Prathiksha R** — Department of Computer Science and Engineering, Saveetha Engineering College (Autonomous), Chennai
 - **Bhuvanesh K** — Department of Artificial Intelligence and Data Science, Saveetha Engineering College (Autonomous), Chennai
 
-## 📄 Citation
 
-```bibtex
-@inproceedings{dhanalakshmi2026nilm_ctl,
-  title={Evaluating Transfer Learning for Non-Intrusive Load Disaggregation in Indian Households},
-  author={Dhanalakshmi, J. and Harish, P. K. and Prathiksha, R. and Jesila Mol, J. and Bhuvanesh, K.},
-  booktitle={Saveetha Engineering College Research Symposium / IEEE Conference Submission},
-  year={2026}
-}
-```
